@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "2.0.0",
+  "info": {
+    "title": "Hardware Health Monitor for Splunk",
+    "id": {
+      "group": null,
+      "name": "hardware_health_monitor_for_splunk",
+      "version": "1.0.0"
+    },
+    "author": [
+      {
+        "name": "Ali Zemour",
+        "email": "ali.zemour@gmail.com",
+        "company": null
+      }
+    ],
+    "releaseDate": null,
+    "description": "Temperatures, fans, voltages, power and graphics cards of your Linux servers: what is close to its limit, what stopped, which cards nobody uses. Free for any use. 3 alerts.",
+    "classification": {
+      "intendedAudience": "Security, IT Operations",
+      "categories": [
+        "Security, Fraud & Compliance"
+      ],
+      "developmentStatus": "Production/Stable"
+    },
+    "commonInformationModels": null,
+    "license": {
+      "name": null,
+      "text": null,
+      "uri": null
+    },
+    "privacyPolicy": {
+      "name": null,
+      "text": null,
+      "uri": null
+    },
+    "releaseNotes": {
+      "name": "README",
+      "text": "README.txt",
+      "uri": null
+    }
+  },
+  "dependencies": null,
+  "tasks": null,
+  "inputGroups": null,
+  "incompatibleApps": null,
+  "platformRequirements": null,
+  "supportedDeployments": [
+    "_standalone",
+    "_distributed",
+    "_search_head_clustering"
+  ],
+  "targetWorkloads": [
+    "_search_heads"
+  ]
+}
